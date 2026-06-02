@@ -1,1 +1,1 @@
-# Printing_Prime_Number_in_Array
+This is C++ Program in which we have to Find even number in array.
